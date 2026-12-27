@@ -18,7 +18,8 @@
     "role": "Frontend developer iz Podgorice.",
     "subtitle": "Već {n}+ godine pretvaram dizajn u brze, pristupačne interfejse koji izdrže i kad ih pravi ljudi počnu koristiti. | Već {n}+ godina pretvaram dizajn u brze, pristupačne interfejse koji izdrže i kad ih pravi ljudi počnu koristiti.",
     "seeWork": "Pogledaj radove",
-    "getInTouch": "Javi se"
+    "getInTouch": "Javi se",
+    "downloadCv": "Preuzmi CV"
   },
   "portrait": {
     "alt": "Dimitrije Gerenčić na gradskoj ulici"
@@ -160,6 +161,74 @@
                 "description": "Interfejs napravljen u Nuxt UI, sa optimizovanim slikama, glatkim prelazom između svijetle i tamne teme i rasporedom koji radi od telefona do širokog ekrana."
               }
             ]
+          }
+        ]
+      },
+      "domapay": {
+        "role": "Frontend Developer",
+        "summary": "Softverska kompanija iz Podgorice koja pravi kompletne sisteme za firme i organizacije. Nosim najveći dio frontenda na tri njena proizvoda, na webu i mobilnom.",
+        "projects": [
+          {
+            "key": "ezgrada",
+            "name": "eZgrada",
+            "description": "Mobilna aplikacija za upravljanje zgradama za iOS i Android, u kojoj su računi i uplate, obavještenja, prijave kvarova sa slikama, glasanja i ankete na jednom mjestu.",
+            "tech": [
+              "React Native",
+              "Expo",
+              "TypeScript",
+              "TanStack Query",
+              "React Hook Form",
+              "Zod"
+            ],
+            "features": [
+              {
+                "name": "Jedna aplikacija, tri uloge",
+                "description": "Upravnici, vlasnici i podstanari imaju svaki svoj prikaz, samo sa onim što im treba."
+              },
+              {
+                "name": "U obje prodavnice",
+                "description": "Objavljena na App Store-u i Google Play-u i redovno se ažurira, uz linkove koji se otvaraju direktno u aplikaciji i obavještenja o novoj verziji."
+              }
+            ]
+          },
+          {
+            "key": "saldodesk",
+            "name": "SaldoDesk",
+            "description": "Web platforma za računovodstvene agencije koja na jednom mjestu spaja klijente, ugovore, mail, bankovne izvode, potraživanja i poreske obaveze, uz grafikone, izvoz podataka i prava pristupa za više agencija.",
+            "tech": [
+              "React",
+              "TypeScript",
+              "Vite",
+              "TanStack Query",
+              "Tailwind CSS",
+              "shadcn/ui",
+              "Recharts"
+            ],
+            "features": [
+              {
+                "name": "Uređivač ugovora",
+                "description": "Ugovori se pišu iz šablona direktno u browseru, sa oznakama koje same popunjavaju podatke o klijentu."
+              },
+              {
+                "name": "Mail i izvodi",
+                "description": "Agencije vode svoj mail unutar aplikacije, a bankovni izvodi se povezuju sa pravim klijentom."
+              }
+            ]
+          },
+          {
+            "key": "membership",
+            "name": "Evidencija članstva",
+            "description": "Sistem za vođenje članstva sa javnom prijavom, odobravanjem prijava, pretragom članova, izvozom u Excel i PDF, grafikonima, obavještenjima i evidencijom izmjena. Pristup zavisi od uloge i opštine.",
+            "tech": [
+              "React",
+              "TypeScript",
+              "Vite",
+              "TanStack Query",
+              "Tailwind CSS",
+              "shadcn/ui",
+              "Zustand"
+            ],
+            "features": []
           }
         ]
       },

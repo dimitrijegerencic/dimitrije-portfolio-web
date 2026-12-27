@@ -86,6 +86,18 @@ const words = computed(() => t('hero.tagline').split(' '))
               class="rounded-lg text-muted hover:text-(--brand)"
               :style="{ '--brand': social.brand }"
             />
+            <UButton
+              to="/dimitrije-gerencic-cv.pdf"
+              external
+              download="Dimitrije Gerencic CV.pdf"
+              icon="i-lucide-download"
+              size="xl"
+              color="neutral"
+              variant="ghost"
+              class="rounded-lg text-muted hover:text-primary"
+            >
+              {{ t('hero.downloadCv') }}
+            </UButton>
           </div>
         </div>
       </div>

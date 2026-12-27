@@ -18,7 +18,8 @@
     "role": "Frontend developer from Podgorica, Montenegro.",
     "subtitle": "For {n}+ years I've been turning designs into fast, accessible interfaces that hold up once real people start clicking.",
     "seeWork": "See my work",
-    "getInTouch": "Get in touch"
+    "getInTouch": "Get in touch",
+    "downloadCv": "Download CV"
   },
   "portrait": {
     "alt": "Dimitrije Gerenčić standing on a city street"
@@ -160,6 +161,74 @@
                 "description": "Interface built with Nuxt UI, with optimised images, smooth light and dark modes and layouts that hold up from phone to widescreen."
               }
             ]
+          }
+        ]
+      },
+      "domapay": {
+        "role": "Frontend Developer",
+        "summary": "Software company from Podgorica building complete systems for businesses and organisations. I'm the lead contributor to the frontend of three of its products, on web and mobile.",
+        "projects": [
+          {
+            "key": "ezgrada",
+            "name": "eZgrada",
+            "description": "A mobile app for building management on iOS and Android, where bills and payments, announcements, issue reports with photos, votes and surveys all live in one place.",
+            "tech": [
+              "React Native",
+              "Expo",
+              "TypeScript",
+              "TanStack Query",
+              "React Hook Form",
+              "Zod"
+            ],
+            "features": [
+              {
+                "name": "One app, three roles",
+                "description": "Building managers, owners and tenants each get their own view, with only the things they need."
+              },
+              {
+                "name": "Live in both stores",
+                "description": "Published on the App Store and Google Play and updated regularly, with deep links and in-app update prompts."
+              }
+            ]
+          },
+          {
+            "key": "saldodesk",
+            "name": "SaldoDesk",
+            "description": "A web platform for accounting agencies that brings clients, contracts, email, bank statements, receivables and tax obligations into one place, with dashboards, exports and permission-based access for multiple agencies.",
+            "tech": [
+              "React",
+              "TypeScript",
+              "Vite",
+              "TanStack Query",
+              "Tailwind CSS",
+              "shadcn/ui",
+              "Recharts"
+            ],
+            "features": [
+              {
+                "name": "Contract editor",
+                "description": "Contracts are written from templates right in the browser, with tags that fill in each client's details."
+              },
+              {
+                "name": "Mail and bank statements",
+                "description": "Agencies handle their email inside the app, and bank statements are matched to the right client."
+              }
+            ]
+          },
+          {
+            "key": "membership",
+            "name": "Membership Registry",
+            "description": "A membership management system with a public application form, an approval flow, member search, Excel and PDF export, dashboards, notifications and an audit log. Access is scoped by role and municipality.",
+            "tech": [
+              "React",
+              "TypeScript",
+              "Vite",
+              "TanStack Query",
+              "Tailwind CSS",
+              "shadcn/ui",
+              "Zustand"
+            ],
+            "features": []
           }
         ]
       },
