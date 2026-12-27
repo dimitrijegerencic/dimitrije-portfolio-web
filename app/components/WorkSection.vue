@@ -26,11 +26,14 @@ interface Entry {
   // Optional exact months (1–12), shown under the years
   startMonth?: number
   endMonth?: number
+  // A dark logo, brightened on hover in the dark theme so it doesn't vanish
+  darkLogo?: boolean
 }
 
-// Newest first, so where I am now is the first thing you see. Text lives in the locale files; logos and dates live here.
+// Newest first, so where I am now is the first thing you see; of the two current jobs, the full-time one leads. Text lives in the locale files; logos and dates live here.
 const entries: Entry[] = [
   { key: 'codeus', company: 'Codeus', url: 'https://codeus.me', logo: '/logos/codeus.svg', start: 2023, end: null, startMonth: 4 },
+  { key: 'domapay', company: 'DomaPay', url: 'https://www.domapay.me', logo: '/logos/domapay.svg', start: 2026, end: null, startMonth: 5, darkLogo: true },
   { key: 'amplitudo', company: 'Amplitudo', url: 'https://amplitudo.me', logo: '/logos/amplitudo.svg', start: 2022, end: 2023, startMonth: 7, endMonth: 1 },
   { key: 'ucg', company: 'University of Montenegro', url: 'https://www.ucg.ac.me', logo: '/logos/ucg.svg', start: 2019, end: 2022 }
 ]
@@ -47,13 +50,18 @@ interface ProjectMark {
   // ...or a logo image
   src?: string
   mask?: string
+  // As on Entry
+  darkLogo?: boolean
 }
 
 const projectMarks: Record<string, ProjectMark> = {
   'healthcare': { icon: 'i-lucide-stethoscope', brand: '#16A34A' },
   'precise': { src: '/logos/precise.png', mask: '/logos/precise-mask.png' },
   'equate': { src: '/logos/equate.png' },
-  'codeus-site': { src: '/logos/codeus.svg' }
+  'codeus-site': { src: '/logos/codeus.svg' },
+  'ezgrada': { src: '/logos/ezgrada.svg', darkLogo: true },
+  'saldodesk': { src: '/logos/saldodesk.svg', darkLogo: true },
+  'membership': { icon: 'i-lucide-users', brand: '#F97316' }
 }
 
 function markOf(project: Project): ProjectMark | undefined {
@@ -212,6 +220,7 @@ function months(entry: Entry) {
                   :src="item.logo"
                   alt=""
                   class="absolute inset-0 size-full object-contain opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                  :class="item.darkLogo && 'dark:brightness-[2.4]'"
                 >
               </span>
               <span class="font-display text-4xl leading-none font-extrabold text-highlighted sm:text-5xl">
@@ -267,6 +276,7 @@ function months(entry: Entry) {
                         :src="markOf(project)!.src"
                         alt=""
                         class="absolute inset-0 size-full object-contain opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                        :class="markOf(project)!.darkLogo && 'dark:brightness-[2.4]'"
                       >
                     </span>
                     <!-- Otherwise a small peak, echoing the ridge, marks where each project starts -->
